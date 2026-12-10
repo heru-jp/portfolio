@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sonara",
+    "name": "Sonara",
+    "subtitle": "AI-Powered Speech Separation",
+    "description": "Sonara is an AI-powered audio application that separates overlapping speech into individual speaker tracks using deep learning. I worked on audio preprocessing, dataset preparation, model training, and performance evaluation using SI-SDR. I also developed an interactive frontend that allows users to upload or record audio, separate speakers, compare results, and download individual audio tracks.",
+    "image": "images/project-placeholder.svg",
+    "imageAlt": "Illustrative audio waveforms for Sonara; screenshot placeholder",
+    "tech": [
+      "Python",
+      "PyTorch",
+      "Asteroid",
+      "DPRNN",
+      "SepFormer",
+      "FastAPI",
+      "Streamlit",
+      "Docker",
+      "Google Cloud"
+    ],
+    "github": "TODO: Add the full URL of the sonara_frontend repository",
+    "demo": "TODO: Add the live demo URL if available"
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "name": "Helmut Hums",
+  "initials": "HH",
+  "role": "Data Scientist",
+  "location": "Tokyo, Japan",
+  "intro": "A business background, an international perspective and a passion for building useful things with data.",
+  "profileImage": "images/profile-placeholder.svg",
+  "profileAlt": "Japanese-inspired landscape illustration; placeholder for Helmut Hums’s profile photo",
+  "defaultTheme": "light",
+  "about": [
+    "Originally from Austria and now based in Tokyo, I spent several years running an equestrian and agricultural business before transitioning into tech. Managing employees, customers, suppliers and daily operations taught me how to solve practical problems, communicate clearly and make informed decisions. My earlier work as an emergency medical technician also strengthened my ability to work under pressure.",
+    "My interest in Japan led me to study Japanese in Tokyo and earn a Bachelor's degree in Japanese Studies at the University of Vienna. Living and working across cultures has given me an international perspective and a flexible approach to collaboration.",
+    "After completing Le Wagon Tokyo's Data Science & AI bootcamp, I am now combining my business background with hands-on technical skills in data analysis, machine learning and deep learning. I enjoy building practical solutions to real-world problems and am looking to grow in a data science, analytics or AI role in Japan."
+  ],
+  "facts": [
+    {
+      "label": "Based in",
+      "value": "Tokyo, Japan"
+    },
+    {
+      "label": "Background",
+      "value": "Business & Japanese Studies"
+    },
+    {
+      "label": "Focus",
+      "value": "Data Science & AI"
+    },
+    {
+      "label": "Languages",
+      "value": "German, English, Japanese (JLPT N2)"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Data Fundamentals",
+      "items": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Plotly",
+        "Jupyter",
+        "Git",
+        "GitHub",
+        "Data Cleaning",
+        "Exploratory Data Analysis",
+        "Data Visualization",
+        "Statistics"
+      ]
+    },
+    {
+      "category": "Machine Learning & Modeling",
+      "items": [
+        "Scikit-learn",
+        "statsmodels",
+        "Linear & Logistic Regression",
+        "KNN",
+        "SVM",
+        "Random Forest",
+        "Cross-Validation",
+        "Hyperparameter Tuning",
+        "Time Series (SARIMAX)",
+        "Model Evaluation"
+      ]
+    },
+    {
+      "category": "Deep Learning & AI",
+      "items": [
+        "TensorFlow",
+        "Keras",
+        "PyTorch",
+        "CNNs",
+        "Transformers",
+        "NLP",
+        "DPRNN",
+        "SepFormer",
+        "Audio Processing",
+        "Text Embeddings"
+      ]
+    },
+    {
+      "category": "Deployment & Development",
+      "items": [
+        "Docker",
+        "Google Cloud Run",
+        "FastAPI",
+        "Streamlit"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Self-employed Business Owner",
+      "organization": "Equestrian & agricultural business",
+      "location": "Austria",
+      "period": "2022 – 2026",
+      "description": "Managed daily operations, employee scheduling, customer relationships, supplier negotiations and service agreements. Developed practical skills in problem-solving, prioritization, communication and business decision-making that transfer directly to technical projects.",
+      "todo": "TODO: Add the official business name if you want it displayed."
+    },
+    {
+      "role": "Emergency Medical Technician",
+      "organization": "Austrian Red Cross · Civilian service",
+      "location": "Austria",
+      "period": "2020 – 2021",
+      "description": "Supported emergency medical operations and worked as an ambulance driver. Built experience in teamwork, clear communication, responsibility and decision-making under pressure."
+    }
+  ],
+  "education": [
+    {
+      "role": "Data Science & AI Bootcamp",
+      "organization": "Le Wagon Tokyo",
+      "location": "Tokyo, Japan",
+      "period": "2026",
+      "description": "Practical training in Python, SQL, statistics, machine learning, deep learning and deploying data-driven applications. Collaborated on an audio speech separation application as a final project."
+    },
+    {
+      "role": "Bachelor's degree in Japanese Studies",
+      "organization": "University of Vienna",
+      "location": "Vienna, Austria",
+      "period": "2026",
+      "description": "Studied Japanese language, society and culture, developing research, analytical and intercultural communication skills."
+    }
+  ],
+  "contactIntro": "I'm interested in opportunities in data science, analytics and AI in Japan. Feel free to get in touch or explore my work.",
+  "links": [
+    {
+      "type": "github",
+      "label": "GitHub",
+      "detail": "heru-jp",
+      "url": "https://github.com/heru-jp"
+    },
+    {
+      "type": "linkedin",
+      "label": "LinkedIn",
+      "detail": "Helmut Hums",
+      "url": "https://www.linkedin.com/in/hhums"
+    },
+    {
+      "type": "email",
+      "label": "Email",
+      "detail": "hums.job@gmail.com",
+      "url": "mailto:hums.job@gmail.com"
+    }
+  ],
+  "meta": {
+    "title": "Helmut Hums | Data Scientist in Tokyo",
+    "description": "Helmut Hums — Data Scientist in Tokyo with a background in business, Japanese Studies, machine learning and AI.",
+    "url": "https://heru-jp.github.io/portfolio/",
+    "image": "images/og-image.png",
+    "favicon": "favicon.svg"
+  },
+  "sections": [
+    {
+      "id": "hero",
+      "label": "Home",
+      "japanese": "ホーム"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "title": "About me",
+      "japanese": "自己紹介"
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "title": "Technical skills",
+      "japanese": "技術スキル"
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "title": "Selected projects",
+      "japanese": "プロジェクト"
+    },
+    {
+      "id": "experience",
+      "label": "Experience",
+      "title": "Experience",
+      "japanese": "職務経歴"
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "title": "Education",
+      "japanese": "学歴"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "title": "Get in touch",
+      "japanese": "お問い合わせ"
+    }
+  ],
+  "ui": {
+    "skip": "Skip to content",
+    "explore": "Explore my work",
+    "contact": "Get in touch",
+    "facts": "At a glance",
+    "backToTop": "Back to top ↑",
+    "source": "Source code",
+    "demo": "Live demo",
+    "pending": "Project links coming soon.",
+    "journey": "Portfolio journey",
+    "scroll": "Scroll to explore",
+    "heroJapanese": "東京、日本",
+    "origin": "Austria → Japan",
+    "portraitStamp": "東京"
+  }
+}
