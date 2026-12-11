@@ -17,7 +17,23 @@
       "Docker",
       "Google Cloud"
     ],
-    "github": "TODO: Add the full URL of the sonara_frontend repository",
-    "demo": "TODO: Add the live demo URL if available"
+    "github": "https://github.com/asachs25/Sonara",
+    "demo": "https://sonara.streamlit.app"
+  },
+  {
+    "id": "stockwise",
+    "name": "Stockwise",
+    "subtitle": "Retail Analytics & Inventory Optimization · In progress",
+    "description": "An ongoing project using retail sales and inventory data from the VN2 inventory dataset. I am transforming and combining raw CSV files into a consistent analytical dataset and exploring sales and stock patterns. The next steps are to build a reproducible data pipeline, visualize key inventory metrics and explore demand forecasting to support replenishment decisions.",
+    "image": "images/stockwise-pipeline.svg",
+    "imageAlt": "Conceptual workflow for Stockwise: CSV data, data transformation, analysis and planned reporting.",
+    "tech": [
+      "Python",
+      "Data Transformation",
+      "Exploratory Data Analysis"
+    ],
+    "github": "",
+    "demo": "",
+    "status": "in-progress"
   }
 ]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" role="img" aria-label="Stockwiseのプロジェクト構想">
+<rect width="900" height="650" rx="20" fill="#e8ede7"/><rect x="55" y="58" width="790" height="534" rx="12" fill="#fdfcf8" stroke="#c9d0c4"/>
+<g font-family="Arial, Noto Sans CJK JP, sans-serif"><text x="100" y="130" fill="#253d37" font-size="42" font-weight="bold">stockwise.</text><text x="100" y="164" fill="#576a60" font-size="20">小売データの処理フロー</text>
+<g fill="#f0f3ee" stroke="#c9d0c4"><rect x="100" y="212" width="310" height="126" rx="8"/><rect x="490" y="212" width="310" height="126" rx="8"/><rect x="100" y="385" width="310" height="126" rx="8"/><rect x="490" y="385" width="310" height="126" rx="8" fill="#f8f5ed" stroke-dasharray="6 5"/></g>
+<g fill="#34564a" font-size="14" letter-spacing="2" font-weight="bold"><text x="121" y="242">01 / 抽出</text><text x="511" y="242">02 / 変換</text><text x="121" y="415">03 / 分析</text><text x="511" y="415" fill="#9c664c">04 / 今後の予定</text></g>
+<g fill="#253d37" font-size="23" font-weight="bold"><text x="121" y="280">CSVファイル</text><text x="511" y="280">整形・結合</text><text x="121" y="453">売上・在庫分析</text><text x="511" y="453">可視化・需要予測</text></g>
+<g fill="#576a60" font-size="17"><text x="121" y="308">売上・在庫データ</text><text x="511" y="308">データ形式の統一</text><text x="121" y="481">傾向・主要指標の把握</text><text x="511" y="481">意思決定の支援</text></g>
+<g stroke="#748a79" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M425 275h45m-8-7 8 7-8 7"/><path d="M645 347v18H255v11m-7-7 7 7 7-7"/><path d="M425 448h45m-8-7 8 7-8 7"/></g>
+<text x="450" y="566" text-anchor="middle" fill="#576a60" font-size="13" letter-spacing="2">プロジェクト構想 · 開発中</text></g></svg>

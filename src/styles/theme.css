@@ -214,3 +214,14 @@ a:hover { color: var(--link); }
   .sakura-blossom { width: 65px; opacity: .09; }
 }
 @media (prefers-reduced-motion: reduce) { .sakura-petal { transform: rotate(var(--petal-angle)) !important; } }
+
+@media (min-width: 992px) and (max-width: 1199.98px) { .navbar .nav-link { padding-inline: .42rem; font-size: .81rem; } }
+
+/* Language control and Japanese typography */
+.language-button { width: auto; min-width: 54px; padding: 0 9px; font-size: .78rem; font-weight: 650; white-space: nowrap; }
+html[lang="ja"] body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", sans-serif; }
+html[lang="ja"] .section-heading h2 { font-family: inherit; font-weight: 650; letter-spacing: 0; }
+html[lang="ja"] .section-japanese, html[lang="ja"] .location-jp { display: none; }
+html[lang="ja"] .hero-intro, html[lang="ja"] .about-copy, html[lang="ja"] .timeline-entry, html[lang="ja"] .project-content { line-height: 1.85; }
+@media (min-width: 992px) and (max-width: 1199.98px) { .navbar .nav-link { padding-inline: .32rem; font-size: .78rem; } .navbar .navbar-brand { font-size: .92rem; } }
+@media (max-width: 420px) { .navbar .navbar-brand { font-size: .86rem; margin-right: .25rem; } .navbar .icon-button { width: 36px; height: 38px; } .navbar .language-button { width: auto; min-width: 48px; padding-inline: 6px; } .navbar .brand-mark { width: 30px; height: 30px; } .navbar > .d-flex { gap: .3rem !important; } }

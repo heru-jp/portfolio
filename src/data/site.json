@@ -32,60 +32,49 @@
   ],
   "skills": [
     {
-      "category": "Data Fundamentals",
+      "category": "Software Development & Deployment",
       "items": [
         "Python",
+        "Object-Oriented Programming",
+        "Git & GitHub",
+        "FastAPI",
+        "Docker",
+        "Google Cloud Run",
+        "Testing & Debugging"
+      ]
+    },
+    {
+      "category": "Data Analysis & Statistics",
+      "items": [
         "SQL",
-        "Pandas",
-        "NumPy",
-        "Matplotlib",
-        "Plotly",
-        "Jupyter",
-        "Git",
-        "GitHub",
         "Data Cleaning",
+        "Data Transformation",
         "Exploratory Data Analysis",
         "Data Visualization",
-        "Statistics"
+        "Statistical Analysis"
       ]
     },
     {
       "category": "Machine Learning & Modeling",
       "items": [
-        "Scikit-learn",
-        "statsmodels",
-        "Linear & Logistic Regression",
-        "KNN",
-        "SVM",
+        "Regression",
+        "Classification",
         "Random Forest",
         "Cross-Validation",
         "Hyperparameter Tuning",
-        "Time Series (SARIMAX)",
-        "Model Evaluation"
+        "Model Evaluation",
+        "Time Series Analysis"
       ]
     },
     {
       "category": "Deep Learning & AI",
       "items": [
-        "TensorFlow",
-        "Keras",
-        "PyTorch",
+        "Neural Networks",
         "CNNs",
         "Transformers",
-        "NLP",
-        "DPRNN",
-        "SepFormer",
+        "Natural Language Processing",
         "Audio Processing",
         "Text Embeddings"
-      ]
-    },
-    {
-      "category": "Deployment & Development",
-      "items": [
-        "Docker",
-        "Google Cloud Run",
-        "FastAPI",
-        "Streamlit"
       ]
     }
   ],
@@ -120,6 +109,13 @@
       "location": "Vienna, Austria",
       "period": "2026",
       "description": "Studied Japanese language, society and culture, developing research, analytical and intercultural communication skills."
+    },
+    {
+      "role": "Commercial Academy (HAK)",
+      "organization": "Handelsakademie Bruck an der Leitha",
+      "location": "Bruck an der Leitha, Austria",
+      "period": "2015 – 2020",
+      "description": "Business-focused secondary education covering accounting, business administration and marketing. Developed a foundation in financial analysis, quantitative reasoning and business decision-making."
     }
   ],
   "contactIntro": "I'm interested in opportunities in data science, analytics and AI in Japan. Feel free to get in touch or explore my work.",

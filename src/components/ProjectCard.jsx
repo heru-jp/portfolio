@@ -11,11 +11,11 @@ export default function ProjectCard({ project, ui }) {
         <div className="eyebrow mb-2">{project.subtitle}</div>
         <h3>{project.name}</h3>
         <p className="muted">{project.description}</p>
-        <ul className="tag-list mb-4" aria-label="Technologies">{project.tech.map(tech => <li key={tech} className="skill-tag">{tech}</li>)}</ul>
+        <ul className="tag-list mb-4" aria-label={ui.technologies || "Technologies"}>{project.tech.map(tech => <li key={tech} className="skill-tag">{tech}</li>)}</ul>
         <div className="d-flex gap-3 flex-wrap mt-auto">
           {isLink(project.github) && <a className="project-link" href={project.github} target="_blank" rel="noopener noreferrer"><Icon name="github" size={18}/> {ui.source}</a>}
           {isLink(project.demo) && <a className="project-link" href={project.demo} target="_blank" rel="noopener noreferrer"><Icon name="external" size={18}/> {ui.demo}</a>}
-          {!isLink(project.github) && !isLink(project.demo) && <span className="muted small">{ui.pending}</span>}
+          {project.status !== 'in-progress' && !isLink(project.github) && !isLink(project.demo) && <span className="muted small">{ui.pending}</span>}
         </div>
       </div>
     </div>
